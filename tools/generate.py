@@ -33,8 +33,21 @@ QUEUE = os.path.join(SITE, 'content-queue.json')
 ALLOWED_PRICES = {1000, 1500, 2000, 3000}
 # Percentages that the law and the regulations actually carry.
 ALLOWED_PERCENT = {1.5, 5.0}
-# Article numbers that were read and confirmed in the law / the regulations.
-ALLOWED_ARTICLES = {7, 9, 22, 30, 33, 35, 37, 40}
+# Article numbers that were read and confirmed in the law / the regulations,
+# each with the topic it actually covers. An article may only be cited when the
+# text also talks about that topic, so a page cannot borrow it for something
+# else. (Article 33 was once borrowed for a ban list it does not carry.)
+ARTICLE_TOPIC = {
+    7: ('طرق التعاقد', 'المناقصة العامة', 'الممارسة', 'الاتفاق المباشر', 'المزايدة'),
+    9: ('النشر', 'البوابة', 'بوابة التعاقدات'),
+    22: ('التأمين المؤقت', 'تأمين مؤقت'),
+    30: ('التأمين المؤقت', 'تأمين مؤقت'),
+    33: ('أكثر من عطاء', 'أكثر من عطاء واحد'),
+    35: ('مطابق', 'المطابقة', 'غير مطابقة'),
+    37: ('الإعلان', 'مبلغ التأمين'),
+    40: ('التأمين النهائي', 'تأمين نهائي'),
+}
+ALLOWED_ARTICLES = set(ARTICLE_TOPIC)
 FORBIDDEN_CURRENCY = ('دولار', 'ريال', 'درهم', 'يورو', 'دينار', '£', '$')
 FORBIDDEN_CLAIMS = ('مضمون', 'مضمونة', 'بنضمن', 'نضمن لك', 'معتمد من الحكومة',
                     'أول شركة', 'الشركة الوحيدة', 'بنضمن الترسية')
@@ -202,15 +215,15 @@ def validate(t, topic):
         if float(m.group(1)) not in ALLOWED_PERCENT:
             errors.append('unverified percentage: %s' % m.group(0).strip())
 
-    # Article citations: only the ones that were read.
+    # Article citations: only the ones that were read, and only about the
+    # topic that article actually covers.
     for m in re.finditer(r'(?:المادة|مادة)\s*\(?\s*(\d+)', norm):
-        if int(m.group(1)) not in ALLOWED_ARTICLES:
+        num = int(m.group(1))
+        if num not in ALLOWED_ARTICLES:
             errors.append('unverified article number: %s' % m.group(0).strip())
-
-    # Article 33 is the single-bid prohibition; a page that cites it for
-    # anything else (a general ban list, for instance) is refused.
-    if re.search(r'المادة\s*\(?\s*33', norm) and 'أكثر من عطاء' not in text:
-        errors.append('article 33 cited without the single-bid rule it actually carries')
+            continue
+        if not any(k in text for k in ARTICLE_TOPIC[num]):
+            errors.append('article %d cited outside its subject' % num)
 
     # The governing document has to be named, and the source line has to exist.
     if 'كراسة الشروط' not in text:
@@ -227,8 +240,11 @@ def validate(t, topic):
 
 def main():
     queue = json.load(open(QUEUE, encoding='utf-8'))
+    # Topics whose core is a legal rule are written by hand; the model only
+    # takes the safer general ones.
     topic = next((t for t in queue['topics']
-                  if t.get('status') != 'done' and not bp.slug_exists(t['slug'])), None)
+                  if t.get('status') != 'done' and t.get('mode') != 'hand'
+                  and not bp.slug_exists(t['slug'])), None)
     if not topic:
         print('queue empty: every topic is published')
         return 0

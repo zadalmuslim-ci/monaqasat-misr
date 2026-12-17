@@ -137,8 +137,20 @@ def _sec(s):
     return '\n'.join(out)
 
 
+DL = ('  <section class="card" style="border:2px solid var(--accent)">\n'
+      '    <span class="badge">ملف جاهز للتحميل</span>\n'
+      '    <h2 class="sec" style="margin:6px 0 6px">%s</h2>\n'
+      '    <p>%s</p>\n'
+      '    <a class="btn btn-accent" href="%s" download>حمّل النموذج PDF</a>\n'
+      '    <a class="btn btn-ghost" href="%s" target="_blank" rel="noopener">افتحه في تاب جديد</a>\n'
+      '  </section>\n')
+
+
 def render_page(t):
     body = '\n'.join(_sec(s) for s in t['sections'])
+    d = t.get('download')
+    if d:
+        body = (DL % (d['h'], d['p'], d['file'], d['file'])) + body
     html = HEAD.format(title=t['title'], desc=t['desc'], og_title=t.get('og_title', t['h1']),
                        kicker=t['kicker'], h1=t['h1'], lede=t['lede'], body=body,
                        cta_h=t['cta_h'], cta_p=t['cta_p'], wa=WA)
@@ -156,10 +168,10 @@ def update_index(slug, title, desc=''):
         return False
     card = ('      <a class="tool-card" href="%s.html"><strong>%s</strong><span>%s</span></a>\n'
             % (slug, title, desc))
-    marker = '    </div>\n  </section>\n\n  <section class="cta">'
+    marker = 'id="articles">\n'
     if marker not in s:
         return False
-    s = s.replace(marker, card + marker, 1)
+    s = s.replace(marker, marker + card, 1)
     open(p, 'w', encoding='utf-8').write(s)
     return True
 

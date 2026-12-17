@@ -98,7 +98,7 @@ HEAD = """<!DOCTYPE html>
 
 <footer>
   <div class="wrap">
-    <p><a href="index.html">الرئيسية</a> · <a href="malaf-el-sharika.html">ملف الشركة</a> · <a href="el-ard-el-fanni.html">العرض الفني</a> · <a href="el-ard-el-mali.html">العرض المالي</a> · <a href="asbab-el-esteb3ad.html">أسباب الاستبعاد</a> · <a href="mostanadat-el-tahel.html">المستندات</a> · <a href="ezay-te2ra-elan-monakasa.html">قراءة الإعلان</a> · <a href="khidma.html">اطلب الخدمة</a></p>
+    <p><a href="index.html">الرئيسية</a> · <a href="malaf-el-sharika.html">ملف الشركة</a> · <a href="el-ard-el-fanni.html">العرض الفني</a> · <a href="el-ard-el-mali.html">العرض المالي</a> · <a href="asbab-el-esteb3ad.html">أسباب الاستبعاد</a> · <a href="mostanadat-el-tahel.html">المستندات</a> · <a href="ezay-te2ra-elan-monakasa.html">قراءة الإعلان</a> · <a href="khidma">الباقات</a> · <a href="khidma-ard-fanni">إعداد العرض الفني والمالي</a></p>
     <p>""" + DISCLAIMER + """</p>
   </div>
 </footer>
@@ -138,6 +138,14 @@ def _sec(s):
     return '\n'.join(out)
 
 
+SERVICE_BOX = """  <section class="card" style="border:1.5px dashed var(--accent);background:#fffdf7">
+    <p style="margin:0 0 4px;font-weight:800;font-size:17px">محتاج حد يكتبلك العرض؟</p>
+    <p style="margin:0 0 10px;color:var(--muted);font-size:15px">عرض فني ومالي وملف شركة، مبنيين على كراسة الشروط، ومراجعة قبل التقديم.</p>
+    <a class="btn btn-accent" href="khidma-ard-fanni">شوف خدمة إعداد العرض ←</a>
+  </section>
+"""
+
+
 DL = ('  <section class="card" style="border:2px solid var(--accent)">\n'
       '    <span class="badge">ملف جاهز للتحميل</span>\n'
       '    <h2 class="sec" style="margin:6px 0 6px">%s</h2>\n'
@@ -149,6 +157,8 @@ DL = ('  <section class="card" style="border:2px solid var(--accent)">\n'
 
 def render_page(t):
     body = '\n'.join(_sec(s) for s in t['sections'])
+    if not t.get('no_box'):
+        body = body + SERVICE_BOX
     d = t.get('download')
     if d:
         body = (DL % (d['h'], d['p'], d['file'], d['file'])) + body

@@ -17,6 +17,7 @@ import pages6
 import pages7
 import pages8
 import pages9
+import pages10
 import samples
 import seo
 
@@ -123,6 +124,12 @@ INDEX = """<!DOCTYPE html>
     <p>إحنا بنجهز ونرتب ونراجع المستندات. مش مكتب استشارات قانونية، ومش بنقدم نيابة عنك، ومفيش حد يقدر يضمن لك الترسية. المرجع في أي عملية هو كراسة الشروط والجهة، والقانون ولائحته.</p>
   </section>
 
+  <section class="card" style="border:1.5px dashed var(--accent);background:#fffdf7">
+    <p style="margin:0 0 4px;font-weight:800;font-size:17px">محتاج حد يكتبلك العرض؟</p>
+    <p style="margin:0 0 10px;color:var(--muted);font-size:15px">عرض فني ومالي وملف شركة، مبنيين على كراسة الشروط، ومراجعة قبل التقديم.</p>
+    <a class="btn btn-accent" href="khidma-ard-fanni">شوف خدمة إعداد العرض ←</a>
+  </section>
+
   <section class="cta">
     <h2>ابعت الكراسة، وخد رد بالسعر والمدة</h2>
     <p>ابعتلنا على واتساب نوع العملية واسم الجهة والكراسة لو معاك. هنرد عليك بالمطلوب والسعر والمدة قبل أي دفع.</p>
@@ -142,7 +149,7 @@ INDEX = """<!DOCTYPE html>
 
 <footer>
   <div class="wrap">
-    <p><a href="malaf-el-sharika.html">ملف الشركة</a> · <a href="el-ard-el-fanni.html">العرض الفني</a> · <a href="el-ard-el-mali.html">العرض المالي</a> · <a href="asbab-el-esteb3ad.html">أسباب الاستبعاد</a> · <a href="mostanadat-el-tahel.html">المستندات</a> · <a href="ezay-te2ra-elan-monakasa.html">قراءة الإعلان</a> · <a href="khidma.html">اطلب الخدمة</a></p>
+    <p><a href="malaf-el-sharika.html">ملف الشركة</a> · <a href="el-ard-el-fanni.html">العرض الفني</a> · <a href="el-ard-el-mali.html">العرض المالي</a> · <a href="asbab-el-esteb3ad.html">أسباب الاستبعاد</a> · <a href="mostanadat-el-tahel.html">المستندات</a> · <a href="ezay-te2ra-elan-monakasa.html">قراءة الإعلان</a> · <a href="khidma">الباقات</a> · <a href="khidma-ard-fanni">إعداد العرض الفني والمالي</a></p>
     <p>%(disclaimer)s</p>
   </div>
 </footer>
@@ -177,13 +184,13 @@ NOTFOUND = """<!DOCTYPE html>
 
 def main():
     made = []
-    for t in pages.PAGES + pages2.PAGES + pages3.PAGES + pages4.PAGES + pages5.PAGES + pages6.PAGES + pages7.PAGES + pages8.PAGES + pages9.PAGES + samples.SAMPLES:
+    for t in pages.PAGES + pages2.PAGES + pages3.PAGES + pages4.PAGES + pages5.PAGES + pages6.PAGES + pages7.PAGES + pages8.PAGES + pages9.PAGES + pages10.PAGES + samples.SAMPLES:
         made.append(os.path.basename(bp.render_page(t)))
     ctx = dict(base=seo.BASE, mark=bp.MARK, brand=bp.BRAND, wa=bp.WA,
                phone=bp.PHONE, disclaimer=bp.DISCLAIMER)
     open(os.path.join(bp.SITE, 'index.html'), 'w', encoding='utf-8').write(INDEX % ctx)
     open(os.path.join(bp.SITE, '404.html'), 'w', encoding='utf-8').write(NOTFOUND % ctx)
-    for t in pages2.PAGES + pages3.PAGES + pages4.PAGES + pages5.PAGES + pages6.PAGES + pages7.PAGES + pages8.PAGES + pages9.PAGES:
+    for t in pages2.PAGES + pages3.PAGES + pages4.PAGES + pages5.PAGES + pages6.PAGES + pages7.PAGES + pages8.PAGES + pages9.PAGES + pages10.PAGES:
         bp.update_index(t['slug'], t['h1'], t['desc'])
     open(os.path.join(bp.SITE, '.nojekyll'), 'w').close()
     c, n = seo.apply()

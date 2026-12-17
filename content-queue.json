@@ -1,0 +1,256 @@
+{
+ "topics": [
+  {
+   "slug": "el-tasnef-el-matloob",
+   "title": "التصنيف المطلوب في كراسة الشروط",
+   "question": "إزاي أعرف التصنيف والفئة المطلوبة قبل ما أشتري الكراسة؟",
+   "status": "todo"
+  },
+  {
+   "slug": "el-mokhalasat",
+   "title": "المستخلصات وإزاي بتتصرف",
+   "question": "المستخلصات بتتصرف إزاي وإيه اللي لازم يكون في العقد عشان تستلم فلوسك؟",
+   "status": "todo"
+  },
+  {
+   "slug": "mokhater-el-as3ar",
+   "title": "مخاطر الأسعار ومدة التنفيذ",
+   "question": "إزاي أحسب مخاطر تغير أسعار المواد خلال مدة التنفيذ؟",
+   "status": "todo"
+  },
+  {
+   "slug": "shorout-el-3aqd",
+   "title": "شروط العقد اللي لازم تقراها",
+   "question": "إيه الشروط اللي لازم تراجعها في مسودة العقد قبل التوقيع؟",
+   "status": "todo"
+  },
+  {
+   "slug": "gharamat-el-ta2kheer",
+   "title": "غرامات التأخير",
+   "question": "غرامة التأخير بتتحسب إزاي وإيه اللي بيحددها؟",
+   "status": "todo"
+  },
+  {
+   "slug": "taswiya-el-monaza3at",
+   "title": "تسوية المنازعات والتحكيم",
+   "question": "إيه الطرق المتاحة لتسوية الخلاف مع الجهة بعد الترسية؟",
+   "status": "todo"
+  },
+  {
+   "slug": "elta2meen-el-moa2at",
+   "title": "التأمين المؤقت: إمتى بيرجع؟",
+   "question": "إمتى بيرجع التأمين المؤقت وإيه اللي بيأخره؟",
+   "status": "todo"
+  },
+  {
+   "slug": "marahil-el-taqyeem",
+   "title": "مراحل تقييم العروض",
+   "question": "العرض بيتقيّم على مراحل إيه من لحظة التقديم للترسية؟",
+   "status": "todo"
+  },
+  {
+   "slug": "el-mozayada",
+   "title": "المزايدات: الفرق عن المناقصة",
+   "question": "إيه الفرق بين المزايدة والمناقصة وإمتى بتستخدم كل واحدة؟",
+   "status": "todo"
+  },
+  {
+   "slug": "el-etefaq-el-mobasher",
+   "title": "الاتفاق المباشر",
+   "question": "إمتى يجوز التعاقد بالاتفاق المباشر وإيه اللي بيتطلبه؟",
+   "status": "todo"
+  },
+  {
+   "slug": "el-momarsa",
+   "title": "الممارسة العامة والمحدودة",
+   "question": "إيه الفرق بين الممارسة العامة والمحدودة وإمتى تتستخدم؟",
+   "status": "todo"
+  },
+  {
+   "slug": "el-monakasa-el-mahaliya",
+   "title": "المناقصة المحلية",
+   "question": "إيه معنى المناقصة المحلية ومين يقدر يشارك فيها؟",
+   "status": "todo"
+  },
+  {
+   "slug": "el-ta2hel-el-mosbaq",
+   "title": "التأهيل المسبق",
+   "question": "إزاي أستعد للتأهيل المسبق وإيه اللي بيتقيّم فيه؟",
+   "status": "todo"
+  },
+  {
+   "slug": "el-mozakera-el-faniya",
+   "title": "المذكرة الفنية",
+   "question": "إيه اللي بيدخل في المذكرة الفنية وإزاي تتكتب؟",
+   "status": "todo"
+  },
+  {
+   "slug": "el-khadamat-el-istishariya",
+   "title": "الخدمات الاستشارية",
+   "question": "الخدمات الاستشارية بتتقيّم إزاي وبتختلف عن التوريد إزاي؟",
+   "status": "todo"
+  },
+  {
+   "slug": "el-montag-el-mahali",
+   "title": "أفضلية المنتج المحلي",
+   "question": "إمتى بتنطبق أفضلية المنتج المحلي وإيه اللي لازم أثبته؟",
+   "status": "todo"
+  },
+  {
+   "slug": "el-tas3ir-el-mokate3",
+   "title": "التسعير المقطوع",
+   "question": "إمتى يكون التسعير مقطوع وإيه مخاطره؟",
+   "status": "todo"
+  },
+  {
+   "slug": "el-as3ar-el-tahliliya",
+   "title": "الأسعار التحليلية",
+   "question": "إيه اللي بيتكتب في تحليل السعر وإزاي أدافع عنه؟",
+   "status": "todo"
+  },
+  {
+   "slug": "ta3delat-el-karasa",
+   "title": "الملاحق والتعديلات على الكراسة",
+   "question": "إزاي أتابع التعديلات اللي بتنزل على الكراسة بعد شرائها؟",
+   "status": "todo"
+  },
+  {
+   "slug": "el-istifsarat",
+   "title": "الاستفسارات قبل التقديم",
+   "question": "إزاي أقدم استفسار عن بند غامض في الكراسة؟",
+   "status": "todo"
+  },
+  {
+   "slug": "el-tazallom",
+   "title": "الشكاوى والتظلمات",
+   "question": "إزاي أقدم شكوى أو تظلم وإيه اللي لازم يكون فيها؟",
+   "status": "todo"
+  },
+  {
+   "slug": "el-hazr",
+   "title": "الحظر من التعامل مع الجهات",
+   "question": "إيه اللي بيؤدي لحظر الشركة وإزاي أتأكد إنها مش محظورة؟",
+   "status": "todo"
+  },
+  {
+   "slug": "el-tasleem-el-electroni",
+   "title": "التقديم الإلكتروني",
+   "question": "إيه اللي بيتغير لما التقديم يكون إلكتروني؟",
+   "status": "todo"
+  },
+  {
+   "slug": "el-tawkeel",
+   "title": "التوكيل والتفويض بالتوقيع",
+   "question": "إيه اللي لازم يكون في التوكيل اللي بيمضي العطاء؟",
+   "status": "todo"
+  },
+  {
+   "slug": "el-shahadat",
+   "title": "الشهادات والمستندات السارية",
+   "question": "إزاي أتأكد إن كل الشهادات سارية يوم التقديم؟",
+   "status": "todo"
+  },
+  {
+   "slug": "el-mezaniya",
+   "title": "الميزانية والملاءة المالية",
+   "question": "إيه اللي بيتقري من الميزانية في التقييم؟",
+   "status": "todo"
+  },
+  {
+   "slug": "el-3amal-el-sabika",
+   "title": "إثبات الأعمال السابقة",
+   "question": "إيه المستندات اللي بتثبت الأعمال السابقة؟",
+   "status": "todo"
+  },
+  {
+   "slug": "el-koin-el-fanni",
+   "title": "الجهاز الفني",
+   "question": "إيه اللي بيتقيّم في الجهاز الفني؟",
+   "status": "todo"
+  },
+  {
+   "slug": "el-me3dat",
+   "title": "المعدات",
+   "question": "إزاي أثبت ملكية المعدات أو إيجارها؟",
+   "status": "todo"
+  },
+  {
+   "slug": "el-gawda",
+   "title": "خطة الجودة",
+   "question": "إيه اللي بيتوقع من خطة الجودة في العرض الفني؟",
+   "status": "todo"
+  },
+  {
+   "slug": "el-salama",
+   "title": "خطة السلامة والصحة المهنية",
+   "question": "إيه اللي لازم يكون في خطة السلامة؟",
+   "status": "todo"
+  },
+  {
+   "slug": "el-daman",
+   "title": "فترة الضمان",
+   "question": "إيه اللي بيتكتب في بند الضمان؟",
+   "status": "todo"
+  },
+  {
+   "slug": "el-siyana",
+   "title": "الصيانة بعد التسليم",
+   "question": "إزاي أغطي الصيانة في العرض من غير ما أخسر؟",
+   "status": "todo"
+  },
+  {
+   "slug": "el-moqawel-el-baten",
+   "title": "مقاول الباطن",
+   "question": "إمتى يجوز الاستعانة بمقاول باطن وإزاي يتكتب؟",
+   "status": "todo"
+  },
+  {
+   "slug": "el-tahalof",
+   "title": "التحالف بين الشركات",
+   "question": "إزاي أقدم في تحالف وإيه اللي بيتطلب في المستندات؟",
+   "status": "todo"
+  },
+  {
+   "slug": "forq-el-as3ar",
+   "title": "فروق الأسعار بعد الترسية",
+   "question": "إيه اللي بيحصل لو أسعار المواد اتغيرت بعد الترسية؟",
+   "status": "todo"
+  },
+  {
+   "slug": "el-mokhalafat",
+   "title": "المخالفات والجزاءات",
+   "question": "إيه الجزاءات اللي بتحصل عند الإخلال بالتنفيذ؟",
+   "status": "todo"
+  },
+  {
+   "slug": "el-ekhlaal",
+   "title": "الإخلال بالعقد",
+   "question": "إمتى بيتفسخ العقد وإيه اللي بيحمي الشركة؟",
+   "status": "todo"
+  },
+  {
+   "slug": "el-monakasa-el-dawliya",
+   "title": "المناقصات الدولية",
+   "question": "إيه اللي بيختلف في المناقصة اللي بتشارك فيها شركات أجنبية؟",
+   "status": "todo"
+  },
+  {
+   "slug": "tahdid-el-karasa",
+   "title": "شراء كراسة الشروط",
+   "question": "إمتى تشتري الكراسة وإمتى توفر فلوسها؟",
+   "status": "todo"
+  },
+  {
+   "slug": "tahdid-el-monakasa",
+   "title": "اختيار المناقصة المناسبة",
+   "question": "إزاي تختار المناقصة اللي تستاهل تقدم فيها؟",
+   "status": "todo"
+  },
+  {
+   "slug": "el-mokhata-el-rasmiya",
+   "title": "المخاطبات الرسمية مع الجهة",
+   "question": "إزاي تكتب خطاب رسمي للجهة قبل أو بعد التقديم؟",
+   "status": "todo"
+  }
+ ]
+}

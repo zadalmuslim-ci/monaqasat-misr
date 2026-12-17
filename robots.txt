@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://monaqasat-misr.pages.dev/sitemap.xml

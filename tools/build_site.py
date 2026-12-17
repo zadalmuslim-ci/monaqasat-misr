@@ -47,7 +47,7 @@ INDEX = """<!DOCTYPE html>
       <a href="el-ard-el-fanni.html">العرض الفني</a>
       <a href="el-ard-el-mali.html">العرض المالي</a>
       <a href="asbab-el-esteb3ad.html">أسباب الاستبعاد</a>
-      <a href="khidma.html">اطلب الخدمة</a>
+      <a href="khidma-ard-fanni">الأسعار والخدمة</a>
     </nav>
   </div>
 </header>
@@ -86,8 +86,8 @@ INDEX = """<!DOCTYPE html>
   <section class="card" style="border:2px solid var(--teal)">
     <span class="badge">خدمة مدفوعة</span>
     <h2 class="sec" style="margin:6px 0 6px">عندك مناقصة جاية؟</h2>
-    <p>ملف شركة ١٠٠٠ جنيه · عرض فني ١٥٠٠ جنيه · الاتنين مع بعض ٢٠٠٠ جنيه · مراجعة كاملة قبل التقديم ٣٠٠٠ جنيه.</p>
-    <a class="btn btn-teal" href="khidma.html">شوف الباقات والخطوات</a>
+    <p>مراجعة عرض جاهز ١٬٢٥٠ جنيه · العرض الفني كامل ٢٬٥٠٠ جنيه · العرض الفني + المالي ٣٬٧٠٠ جنيه.</p>
+    <a class="btn btn-teal" href="khidma-ard-fanni">الأسعار والخطوات</a>
   </section>
 
   <section class="card">
@@ -105,7 +105,7 @@ INDEX = """<!DOCTYPE html>
       <li>نجهز الملف ونرتبه على ترتيب الكراسة، ونراجعه على قايمة الاستبعاد.</li>
       <li>تستلم الملف، تراجعه، ونعدل لحد ما يبقى جاهز للتقديم.</li>
     </ol>
-    <a class="btn btn-teal" href="khidma.html">ابدأ من هنا</a>
+    <a class="btn btn-teal" href="khidma-ard-fanni">ابدأ من هنا</a>
   </section>
 
   <section class="card">
@@ -133,9 +133,9 @@ INDEX = """<!DOCTYPE html>
   <section class="cta">
     <h2>ابعت الكراسة، وخد رد بالسعر والمدة</h2>
     <p>ابعتلنا على واتساب نوع العملية واسم الجهة والكراسة لو معاك. هنرد عليك بالمطلوب والسعر والمدة قبل أي دفع.</p>
-    <p class="price">ملف شركة ١٠٠٠ جنيه · عرض فني ١٥٠٠ جنيه · الاتنين مع بعض ٢٠٠٠ جنيه</p>
+    <p class="price">مراجعة عرض جاهز ١٬٢٥٠ جنيه · العرض الفني كامل ٢٬٥٠٠ · الفني + المالي ٣٬٧٠٠</p>
     <a class="btn btn-accent" href="%(wa)s">كلّمنا على واتساب: %(phone)s</a>
-    <a class="btn btn-ghost" href="khidma.html">شوف الباقات وخطوات الطلب</a>
+    <a class="btn btn-ghost" href="khidma-ard-fanni">الأسعار وخطوات الطلب</a>
     <button class="btn btn-ghost" type="button" data-copy="%(phone)s">انسخ رقم فودافون كاش</button>
     <p class="fine">الدفع فودافون كاش على <strong>%(phone)s</strong> بعد الاتفاق على السعر والشغل المطلوب.</p>
   </section>
@@ -175,7 +175,7 @@ NOTFOUND = """<!DOCTYPE html>
   <p>يمكن اللينك قديم أو فيه غلطة. ارجع للرئيسية أو شوف صفحات الشرح.</p></section>
   <section class="card"><a class="btn btn-teal" href="index.html">الرئيسية</a>
   <a class="btn btn-ghost" href="malaf-el-sharika.html">ملف الشركة</a>
-  <a class="btn btn-ghost" href="khidma.html">اطلب الخدمة</a></section>
+  <a class="btn btn-ghost" href="khidma-ard-fanni">الأسعار والخدمة</a></section>
 </main>
 </body>
 </html>

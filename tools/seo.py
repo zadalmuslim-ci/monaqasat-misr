@@ -12,7 +12,7 @@ BASE = 'https://monaqasat-misr.pages.dev/'
 SITE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 # Priority by role, so a service page outranks a guide in the sitemap.
-HIGH = {'index': '1.0', 'khidma': '0.9', 'malaf-el-sharika': '0.9',
+HIGH = {'index': '1.0', 'khidma-ard-fanni': '0.9', 'malaf-el-sharika': '0.9',
         'el-ard-el-fanni': '0.9', 'el-ard-el-mali': '0.8',
         'asbab-el-esteb3ad': '0.8', 'mostanadat-el-tahel': '0.8',
         'ezay-te2ra-elan-monakasa': '0.7', 'malaf-nageh-malaf-marefoud': '0.7'}

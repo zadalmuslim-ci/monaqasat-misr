@@ -60,7 +60,7 @@ HOUSE = """قواعد البيت اللي مينفعش تتكسر:
 - الأسعار المسموح ذكرها فقط: 1000، 1500، 2000، 3000 جنيه (أسعار الخدمة). ممنوع أي مبلغ تاني بالجنيه.
 - ممنوع أي وعد بالترسية أو بالفوز أو بأن الملف "مضمون". ممنوع ادعاء خبرة أو اعتماد أو شركاء.
 - لازم تذكر صريح إن كراسة الشروط هي المرجع في تفاصيل كل عملية، وإن القواعد بتختلف من مناقصة للتانية.
-- لازم يكون في المقال لينك واحد على الأقل من دول: khidma.html أو malaf-el-sharika.html أو el-ard-el-fanni.html أو el-ard-el-mali.html أو asbab-el-esteb3ad.html
+- لازم يكون في المقال لينك واحد على الأقل من دول: khidma-ard-fanni أو malaf-el-sharika أو el-ard-el-fanni أو el-ard-el-mali أو asbab-el-esteb3ad
 - ممنوع أي عملة غير الجنيه المصري.
 """
 
@@ -232,8 +232,8 @@ def validate(t, topic):
     if not any(k in srcs for k in ('قانون', 'اللائحة', 'البوابة')):
         errors.append('no source line (قانون / اللائحة / البوابة)')
 
-    if not any(x in text for x in ('khidma.html', 'malaf-el-sharika.html', 'el-ard-el-fanni.html',
-                                   'el-ard-el-mali.html', 'asbab-el-esteb3ad.html')):
+    if not any(x in text for x in ('khidma-ard-fanni', 'malaf-el-sharika', 'el-ard-el-fanni',
+                                   'el-ard-el-mali', 'asbab-el-esteb3ad')):
         errors.append('no link to a service or guide page')
     return errors
 

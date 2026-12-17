@@ -30,7 +30,7 @@ NAV = [
     ('el-ard-el-fanni.html', 'العرض الفني'),
     ('el-ard-el-mali.html', 'العرض المالي'),
     ('asbab-el-esteb3ad.html', 'أسباب الاستبعاد'),
-    ('khidma.html', 'اطلب الخدمة'),
+    ('khidma-ard-fanni', 'الخدمة والأسعار'),
 ]
 
 DISCLAIMER = ('المحتوى هنا استرشاد عام مش استشارة قانونية. المرجع في أي عملية هو '
@@ -68,7 +68,7 @@ HEAD = """<!DOCTYPE html>
       <a href="el-ard-el-fanni.html">العرض الفني</a>
       <a href="el-ard-el-mali.html">العرض المالي</a>
       <a href="asbab-el-esteb3ad.html">أسباب الاستبعاد</a>
-      <a href="khidma.html">اطلب الخدمة</a>
+      <a href="khidma-ard-fanni">الأسعار والخدمة</a>
     </nav>
   </div>
 </header>
@@ -83,9 +83,9 @@ HEAD = """<!DOCTYPE html>
   <section class="cta">
     <h2>{cta_h}</h2>
     <p>{cta_p}</p>
-    <p class="price">ملف شركة ١٠٠٠ جنيه · عرض فني ١٥٠٠ جنيه · الاتنين مع بعض ٢٠٠٠ جنيه</p>
+    <p class="price">مراجعة عرض جاهز ١٬٢٥٠ جنيه · العرض الفني كامل ٢٬٥٠٠ جنيه · الفني + المالي ٣٬٧٠٠ جنيه</p>
     <a class="btn btn-accent" href="{wa}">كلّمنا على واتساب: """ + PHONE + """</a>
-    <a class="btn btn-ghost" href="khidma.html">شوف الباقات وخطوات الطلب</a>
+    <a class="btn btn-ghost" href="khidma-ard-fanni">الأسعار وخطوات الطلب</a>
     <button class="btn btn-ghost" type="button" data-copy=\"""" + PHONE + """\">انسخ رقم فودافون كاش</button>
     <p class="fine">الدفع فودافون كاش على <strong>""" + PHONE + """</strong> بعد الاتفاق على السعر والشغل المطلوب.</p>
   </section>

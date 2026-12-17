@@ -12,7 +12,7 @@
    "slug": "el-mokhalasat",
    "title": "المستخلصات وإزاي بتتصرف",
    "question": "المستخلصات بتتصرف إزاي وإيه اللي لازم يكون في العقد عشان تستلم فلوسك؟",
-   "status": "todo",
+   "status": "done",
    "mode": "hand"
   },
   {
@@ -31,7 +31,7 @@
    "slug": "gharamat-el-ta2kheer",
    "title": "غرامات التأخير",
    "question": "غرامة التأخير بتتحسب إزاي وإيه اللي بيحددها؟",
-   "status": "todo",
+   "status": "done",
    "mode": "hand"
   },
   {
@@ -44,35 +44,35 @@
    "slug": "elta2meen-el-moa2at",
    "title": "التأمين المؤقت: إمتى بيرجع؟",
    "question": "إمتى بيرجع التأمين المؤقت وإيه اللي بيأخره؟",
-   "status": "todo",
+   "status": "done",
    "mode": "hand"
   },
   {
    "slug": "marahil-el-taqyeem",
    "title": "مراحل تقييم العروض",
    "question": "العرض بيتقيّم على مراحل إيه من لحظة التقديم للترسية؟",
-   "status": "todo",
+   "status": "done",
    "mode": "hand"
   },
   {
    "slug": "el-mozayada",
    "title": "المزايدات: الفرق عن المناقصة",
    "question": "إيه الفرق بين المزايدة والمناقصة وإمتى بتستخدم كل واحدة؟",
-   "status": "todo",
+   "status": "done",
    "mode": "hand"
   },
   {
    "slug": "el-etefaq-el-mobasher",
    "title": "الاتفاق المباشر",
    "question": "إمتى يجوز التعاقد بالاتفاق المباشر وإيه اللي بيتطلبه؟",
-   "status": "todo",
+   "status": "done",
    "mode": "hand"
   },
   {
    "slug": "el-momarsa",
    "title": "الممارسة العامة والمحدودة",
    "question": "إيه الفرق بين الممارسة العامة والمحدودة وإمتى تتستخدم؟",
-   "status": "todo",
+   "status": "done",
    "mode": "hand"
   },
   {
@@ -86,7 +86,7 @@
    "slug": "el-ta2hel-el-mosbaq",
    "title": "التأهيل المسبق",
    "question": "إزاي أستعد للتأهيل المسبق وإيه اللي بيتقيّم فيه؟",
-   "status": "todo",
+   "status": "done",
    "mode": "hand"
   },
   {
@@ -129,7 +129,7 @@
    "slug": "el-istifsarat",
    "title": "الاستفسارات قبل التقديم",
    "question": "إزاي أقدم استفسار عن بند غامض في الكراسة؟",
-   "status": "todo",
+   "status": "done",
    "mode": "hand"
   },
   {
@@ -142,7 +142,7 @@
    "slug": "el-hazr",
    "title": "الحظر من التعامل مع الجهات",
    "question": "إيه اللي بيؤدي لحظر الشركة وإزاي أتأكد إنها مش محظورة؟",
-   "status": "todo",
+   "status": "done",
    "mode": "hand"
   },
   {
@@ -155,41 +155,41 @@
    "slug": "el-tawkeel",
    "title": "التوكيل والتفويض بالتوقيع",
    "question": "إيه اللي لازم يكون في التوكيل اللي بيمضي العطاء؟",
-   "status": "todo",
+   "status": "done",
    "mode": "hand"
   },
   {
    "slug": "el-shahadat",
    "title": "الشهادات والمستندات السارية",
    "question": "إزاي أتأكد إن كل الشهادات سارية يوم التقديم؟",
-   "status": "todo",
+   "status": "done",
    "mode": "hand"
   },
   {
    "slug": "el-mezaniya",
    "title": "الميزانية والملاءة المالية",
    "question": "إيه اللي بيتقري من الميزانية في التقييم؟",
-   "status": "todo",
+   "status": "done",
    "mode": "hand"
   },
   {
    "slug": "el-3amal-el-sabika",
    "title": "إثبات الأعمال السابقة",
    "question": "إيه المستندات اللي بتثبت الأعمال السابقة؟",
-   "status": "todo"
+   "status": "done"
   },
   {
    "slug": "el-koin-el-fanni",
    "title": "الجهاز الفني",
    "question": "إيه اللي بيتقيّم في الجهاز الفني؟",
-   "status": "todo",
+   "status": "done",
    "mode": "hand"
   },
   {
    "slug": "el-me3dat",
    "title": "المعدات",
    "question": "إزاي أثبت ملكية المعدات أو إيجارها؟",
-   "status": "todo",
+   "status": "done",
    "mode": "hand"
   },
   {
@@ -220,35 +220,35 @@
    "slug": "el-moqawel-el-baten",
    "title": "مقاول الباطن",
    "question": "إمتى يجوز الاستعانة بمقاول باطن وإزاي يتكتب؟",
-   "status": "todo",
+   "status": "done",
    "mode": "hand"
   },
   {
    "slug": "el-tahalof",
    "title": "التحالف بين الشركات",
    "question": "إزاي أقدم في تحالف وإيه اللي بيتطلب في المستندات؟",
-   "status": "todo",
+   "status": "done",
    "mode": "hand"
   },
   {
    "slug": "forq-el-as3ar",
    "title": "فروق الأسعار بعد الترسية",
    "question": "إيه اللي بيحصل لو أسعار المواد اتغيرت بعد الترسية؟",
-   "status": "todo",
+   "status": "done",
    "mode": "hand"
   },
   {
    "slug": "el-mokhalafat",
    "title": "المخالفات والجزاءات",
    "question": "إيه الجزاءات اللي بتحصل عند الإخلال بالتنفيذ؟",
-   "status": "todo",
+   "status": "done",
    "mode": "hand"
   },
   {
    "slug": "el-ekhlaal",
    "title": "الإخلال بالعقد",
    "question": "إمتى بيتفسخ العقد وإيه اللي بيحمي الشركة؟",
-   "status": "todo",
+   "status": "done",
    "mode": "hand"
   },
   {
@@ -261,7 +261,7 @@
    "slug": "tahdid-el-karasa",
    "title": "شراء كراسة الشروط",
    "question": "إمتى تشتري الكراسة وإمتى توفر فلوسها؟",
-   "status": "todo"
+   "status": "done"
   },
   {
    "slug": "tahdid-el-monakasa",
@@ -273,7 +273,7 @@
    "slug": "el-mokhata-el-rasmiya",
    "title": "المخاطبات الرسمية مع الجهة",
    "question": "إزاي تكتب خطاب رسمي للجهة قبل أو بعد التقديم؟",
-   "status": "todo"
+   "status": "done"
   }
  ]
 }

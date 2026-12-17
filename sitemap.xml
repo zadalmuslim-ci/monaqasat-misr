@@ -19,13 +19,16 @@
   <url><loc>https://monaqasat-misr.pages.dev/el-mokhata-el-rasmiya</loc><priority>0.6</priority></url>
   <url><loc>https://monaqasat-misr.pages.dev/el-momarsa</loc><priority>0.6</priority></url>
   <url><loc>https://monaqasat-misr.pages.dev/el-moqawel-el-baten</loc><priority>0.6</priority></url>
+  <url><loc>https://monaqasat-misr.pages.dev/el-mozakera-el-faniya</loc><priority>0.6</priority></url>
   <url><loc>https://monaqasat-misr.pages.dev/el-mozayada</loc><priority>0.6</priority></url>
+  <url><loc>https://monaqasat-misr.pages.dev/el-salama</loc><priority>0.6</priority></url>
   <url><loc>https://monaqasat-misr.pages.dev/el-shahadat</loc><priority>0.6</priority></url>
   <url><loc>https://monaqasat-misr.pages.dev/el-ta2hel-el-mosbaq</loc><priority>0.6</priority></url>
   <url><loc>https://monaqasat-misr.pages.dev/el-tahalof</loc><priority>0.6</priority></url>
   <url><loc>https://monaqasat-misr.pages.dev/el-tas3ir-el-mokate3</loc><priority>0.6</priority></url>
   <url><loc>https://monaqasat-misr.pages.dev/el-tasnef-el-matloob</loc><priority>0.6</priority></url>
   <url><loc>https://monaqasat-misr.pages.dev/el-tawkeel</loc><priority>0.6</priority></url>
+  <url><loc>https://monaqasat-misr.pages.dev/el-tazallom</loc><priority>0.6</priority></url>
   <url><loc>https://monaqasat-misr.pages.dev/elta2meen-el-moa2at</loc><priority>0.6</priority></url>
   <url><loc>https://monaqasat-misr.pages.dev/ezay-te2ra-elan-monakasa</loc><priority>0.7</priority></url>
   <url><loc>https://monaqasat-misr.pages.dev/forq-el-as3ar</loc><priority>0.6</priority></url>
@@ -38,5 +41,6 @@
   <url><loc>https://monaqasat-misr.pages.dev/mostanadat-el-tahel</loc><priority>0.8</priority></url>
   <url><loc>https://monaqasat-misr.pages.dev/nemozag-ard-fanni</loc><priority>0.6</priority></url>
   <url><loc>https://monaqasat-misr.pages.dev/nemozag-malaf-sharika</loc><priority>0.6</priority></url>
+  <url><loc>https://monaqasat-misr.pages.dev/ta3delat-el-karasa</loc><priority>0.6</priority></url>
   <url><loc>https://monaqasat-misr.pages.dev/tahdid-el-karasa</loc><priority>0.6</priority></url>
 </urlset>

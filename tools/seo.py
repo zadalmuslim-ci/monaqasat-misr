@@ -18,6 +18,13 @@ HIGH = {'index': '1.0', 'khidma': '0.9', 'malaf-el-sharika': '0.9',
         'ezay-te2ra-elan-monakasa': '0.7', 'malaf-nageh-malaf-marefoud': '0.7'}
 
 
+def clean_name(name):
+    """The address Cloudflare actually serves: /slug, not /slug.html."""
+    if name == 'index.html':
+        return ''
+    return name[:-5] if name.endswith('.html') else name
+
+
 def _pages():
     out = []
     for name in sorted(os.listdir(SITE)):
@@ -37,8 +44,7 @@ def add_canonicals():
     for name in _pages():
         p = os.path.join(SITE, name)
         s = open(p, encoding='utf-8').read()
-        want = '<link rel="canonical" href="%s%s">' % (
-            BASE, '' if name == 'index.html' else name)
+        want = '<link rel="canonical" href="%s%s">' % (BASE, clean_name(name))
         if want in s:
             continue
         s = re.sub(r'<link rel="canonical"[^>]*>\n?', '', s)
@@ -53,7 +59,7 @@ def add_canonicals():
 def write_sitemap():
     rows = []
     for name in _pages():
-        loc = BASE + ('' if name == 'index.html' else name)
+        loc = BASE + clean_name(name)
         rows.append('  <url><loc>%s</loc><priority>%s</priority></url>' % (loc, priority(name)))
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -67,7 +73,24 @@ def write_robots():
     open(os.path.join(SITE, 'robots.txt'), 'w', encoding='utf-8').write(txt)
 
 
+def clean_links():
+    """Point every internal link at the address that is served, so no page
+    wastes a redirect. Idempotent."""
+    changed = 0
+    for name in _pages():
+        p = os.path.join(SITE, name)
+        s = open(p, encoding='utf-8').read()
+        before = s
+        s = re.sub(r'href="index\.html"', 'href="/"', s)
+        s = re.sub(r'href="([a-z0-9-]+)\.html"', r'href="\1"', s)
+        if s != before:
+            open(p, 'w', encoding='utf-8').write(s)
+            changed += 1
+    return changed
+
+
 def apply():
+    clean_links()
     c = add_canonicals()
     n = write_sitemap()
     write_robots()

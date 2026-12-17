@@ -83,10 +83,11 @@ HEAD = """<!DOCTYPE html>
   <section class="cta">
     <h2>{cta_h}</h2>
     <p>{cta_p}</p>
-    <p class="price">مراجعة عرض جاهز ١٬٢٥٠ جنيه · العرض الفني كامل ٢٬٥٠٠ جنيه · الفني + المالي ٣٬٧٠٠ جنيه</p>
+    <p class="price">مراجعة عرض جاهز ١٬٤٠٠ جنيه · العرض الفني كامل ٢٬٧٠٠ جنيه · الفني + المالي ٤٬١٠٠ جنيه</p>
     <a class="btn btn-accent" href="{wa}">كلّمنا على واتساب: """ + PHONE + """</a>
     <a class="btn btn-ghost" href="khidma-ard-fanni">الأسعار وخطوات الطلب</a>
     <button class="btn btn-ghost" type="button" data-copy=\"""" + PHONE + """\">انسخ رقم فودافون كاش</button>
+    <p class="fine" style="margin:10px 0 0">أو ابعت على الإيميل: <a href="mailto:monaqasat@atomicmail.ai" style="color:#fff;text-decoration:underline">monaqasat@atomicmail.ai</a></p>
     <p class="fine">الدفع فودافون كاش على <strong>""" + PHONE + """</strong> بعد الاتفاق على السعر والشغل المطلوب.</p>
   </section>
 </main>
@@ -99,6 +100,7 @@ HEAD = """<!DOCTYPE html>
 <footer>
   <div class="wrap">
     <p><a href="index.html">الرئيسية</a> · <a href="malaf-el-sharika.html">ملف الشركة</a> · <a href="el-ard-el-fanni.html">العرض الفني</a> · <a href="el-ard-el-mali.html">العرض المالي</a> · <a href="asbab-el-esteb3ad.html">أسباب الاستبعاد</a> · <a href="mostanadat-el-tahel.html">المستندات</a> · <a href="ezay-te2ra-elan-monakasa.html">قراءة الإعلان</a> · <a href="khidma">الباقات</a> · <a href="khidma-ard-fanni">إعداد العرض الفني والمالي</a></p>
+    <p>أو ابعت على الإيميل: <a href="mailto:monaqasat@atomicmail.ai">monaqasat@atomicmail.ai</a></p>
     <p>""" + DISCLAIMER + """</p>
   </div>
 </footer>

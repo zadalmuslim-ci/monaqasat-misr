@@ -86,7 +86,7 @@ INDEX = """<!DOCTYPE html>
   <section class="card" style="border:2px solid var(--teal)">
     <span class="badge">خدمة مدفوعة</span>
     <h2 class="sec" style="margin:6px 0 6px">عندك مناقصة جاية؟</h2>
-    <p>مراجعة عرض جاهز ١٬٢٥٠ جنيه · العرض الفني كامل ٢٬٥٠٠ جنيه · العرض الفني + المالي ٣٬٧٠٠ جنيه.</p>
+    <p>مراجعة عرض جاهز ١٬٤٠٠ جنيه · العرض الفني كامل ٢٬٧٠٠ جنيه · العرض الفني + المالي ٤٬١٠٠ جنيه.</p>
     <a class="btn btn-teal" href="khidma-ard-fanni">الأسعار والخطوات</a>
   </section>
 
@@ -133,10 +133,11 @@ INDEX = """<!DOCTYPE html>
   <section class="cta">
     <h2>ابعت الكراسة، وخد رد بالسعر والمدة</h2>
     <p>ابعتلنا على واتساب نوع العملية واسم الجهة والكراسة لو معاك. هنرد عليك بالمطلوب والسعر والمدة قبل أي دفع.</p>
-    <p class="price">مراجعة عرض جاهز ١٬٢٥٠ جنيه · العرض الفني كامل ٢٬٥٠٠ · الفني + المالي ٣٬٧٠٠</p>
+    <p class="price">مراجعة عرض جاهز ١٬٤٠٠ جنيه · العرض الفني كامل ٢٬٧٠٠ · الفني + المالي ٤٬١٠٠</p>
     <a class="btn btn-accent" href="%(wa)s">كلّمنا على واتساب: %(phone)s</a>
     <a class="btn btn-ghost" href="khidma-ard-fanni">الأسعار وخطوات الطلب</a>
     <button class="btn btn-ghost" type="button" data-copy="%(phone)s">انسخ رقم فودافون كاش</button>
+    <p class="fine" style="margin:10px 0 0">أو ابعت على الإيميل: <a href="mailto:monaqasat@atomicmail.ai" style="color:#fff;text-decoration:underline">monaqasat@atomicmail.ai</a></p>
     <p class="fine">الدفع فودافون كاش على <strong>%(phone)s</strong> بعد الاتفاق على السعر والشغل المطلوب.</p>
   </section>
 
@@ -150,6 +151,7 @@ INDEX = """<!DOCTYPE html>
 <footer>
   <div class="wrap">
     <p><a href="malaf-el-sharika.html">ملف الشركة</a> · <a href="el-ard-el-fanni.html">العرض الفني</a> · <a href="el-ard-el-mali.html">العرض المالي</a> · <a href="asbab-el-esteb3ad.html">أسباب الاستبعاد</a> · <a href="mostanadat-el-tahel.html">المستندات</a> · <a href="ezay-te2ra-elan-monakasa.html">قراءة الإعلان</a> · <a href="khidma">الباقات</a> · <a href="khidma-ard-fanni">إعداد العرض الفني والمالي</a></p>
+    <p>أو ابعت على الإيميل: <a href="mailto:monaqasat@atomicmail.ai">monaqasat@atomicmail.ai</a></p>
     <p>%(disclaimer)s</p>
   </div>
 </footer>

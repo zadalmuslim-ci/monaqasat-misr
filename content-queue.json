@@ -111,13 +111,13 @@
    "slug": "el-tas3ir-el-mokate3",
    "title": "التسعير المقطوع",
    "question": "إمتى يكون التسعير مقطوع وإيه مخاطره؟",
-   "status": "todo"
+   "status": "done"
   },
   {
    "slug": "el-as3ar-el-tahliliya",
    "title": "الأسعار التحليلية",
    "question": "إيه اللي بيتكتب في تحليل السعر وإزاي أدافع عنه؟",
-   "status": "todo"
+   "status": "done"
   },
   {
    "slug": "ta3delat-el-karasa",
@@ -196,7 +196,7 @@
    "slug": "el-gawda",
    "title": "خطة الجودة",
    "question": "إيه اللي بيتوقع من خطة الجودة في العرض الفني؟",
-   "status": "todo"
+   "status": "done"
   },
   {
    "slug": "el-salama",
@@ -208,7 +208,7 @@
    "slug": "el-daman",
    "title": "فترة الضمان",
    "question": "إيه اللي بيتكتب في بند الضمان؟",
-   "status": "todo"
+   "status": "done"
   },
   {
    "slug": "el-siyana",

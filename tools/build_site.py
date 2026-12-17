@@ -15,6 +15,7 @@ import pages4
 import pages5
 import pages6
 import pages7
+import pages8
 import samples
 import seo
 
@@ -175,13 +176,13 @@ NOTFOUND = """<!DOCTYPE html>
 
 def main():
     made = []
-    for t in pages.PAGES + pages2.PAGES + pages3.PAGES + pages4.PAGES + pages5.PAGES + pages6.PAGES + pages7.PAGES + samples.SAMPLES:
+    for t in pages.PAGES + pages2.PAGES + pages3.PAGES + pages4.PAGES + pages5.PAGES + pages6.PAGES + pages7.PAGES + pages8.PAGES + samples.SAMPLES:
         made.append(os.path.basename(bp.render_page(t)))
     ctx = dict(base=seo.BASE, mark=bp.MARK, brand=bp.BRAND, wa=bp.WA,
                phone=bp.PHONE, disclaimer=bp.DISCLAIMER)
     open(os.path.join(bp.SITE, 'index.html'), 'w', encoding='utf-8').write(INDEX % ctx)
     open(os.path.join(bp.SITE, '404.html'), 'w', encoding='utf-8').write(NOTFOUND % ctx)
-    for t in pages2.PAGES + pages3.PAGES + pages4.PAGES + pages5.PAGES + pages6.PAGES + pages7.PAGES:
+    for t in pages2.PAGES + pages3.PAGES + pages4.PAGES + pages5.PAGES + pages6.PAGES + pages7.PAGES + pages8.PAGES:
         bp.update_index(t['slug'], t['h1'], t['desc'])
     open(os.path.join(bp.SITE, '.nojekyll'), 'w').close()
     c, n = seo.apply()

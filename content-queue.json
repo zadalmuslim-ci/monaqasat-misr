@@ -93,7 +93,7 @@
    "slug": "el-mozakera-el-faniya",
    "title": "المذكرة الفنية",
    "question": "إيه اللي بيدخل في المذكرة الفنية وإزاي تتكتب؟",
-   "status": "todo"
+   "status": "done"
   },
   {
    "slug": "el-khadamat-el-istishariya",
@@ -123,7 +123,7 @@
    "slug": "ta3delat-el-karasa",
    "title": "الملاحق والتعديلات على الكراسة",
    "question": "إزاي أتابع التعديلات اللي بتنزل على الكراسة بعد شرائها؟",
-   "status": "todo"
+   "status": "done"
   },
   {
    "slug": "el-istifsarat",
@@ -136,7 +136,7 @@
    "slug": "el-tazallom",
    "title": "الشكاوى والتظلمات",
    "question": "إزاي أقدم شكوى أو تظلم وإيه اللي لازم يكون فيها؟",
-   "status": "todo"
+   "status": "done"
   },
   {
    "slug": "el-hazr",
@@ -202,7 +202,7 @@
    "slug": "el-salama",
    "title": "خطة السلامة والصحة المهنية",
    "question": "إيه اللي لازم يكون في خطة السلامة؟",
-   "status": "todo"
+   "status": "done"
   },
   {
    "slug": "el-daman",

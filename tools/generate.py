@@ -207,6 +207,11 @@ def validate(t, topic):
         if int(m.group(1)) not in ALLOWED_ARTICLES:
             errors.append('unverified article number: %s' % m.group(0).strip())
 
+    # Article 33 is the single-bid prohibition; a page that cites it for
+    # anything else (a general ban list, for instance) is refused.
+    if re.search(r'المادة\s*\(?\s*33', norm) and 'أكثر من عطاء' not in text:
+        errors.append('article 33 cited without the single-bid rule it actually carries')
+
     # The governing document has to be named, and the source line has to exist.
     if 'كراسة الشروط' not in text:
         errors.append('never names كراسة الشروط as the governing document')

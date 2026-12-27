@@ -102,7 +102,8 @@
    "slug": "el-khadamat-el-istishariya",
    "title": "الخدمات الاستشارية",
    "question": "الخدمات الاستشارية بتتقيّم إزاي وبتختلف عن التوريد إزاي؟",
-   "status": "todo"
+   "status": "done",
+   "published_title": "إزاي بتتقيّم الخدمات الاستشارية وبتختلف عن التوريد؟"
   },
   {
    "slug": "el-montag-el-mahali",

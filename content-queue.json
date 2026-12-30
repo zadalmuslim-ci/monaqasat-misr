@@ -154,7 +154,8 @@
    "slug": "el-tasleem-el-electroni",
    "title": "التقديم الإلكتروني",
    "question": "إيه اللي بيتغير لما التقديم يكون إلكتروني؟",
-   "status": "todo"
+   "status": "done",
+   "published_title": "التقديم الإلكتروني: إيه اللي بيتغير؟"
   },
   {
    "slug": "el-tawkeel",
